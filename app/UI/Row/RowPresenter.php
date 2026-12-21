@@ -60,7 +60,7 @@ final class RowPresenter extends AbstractPresenter
 	}
 
 	/**
-	 * @param mixed[] $ids
+	 * @param array<int, int|string> $ids
 	 */
 	public function groupDelete(array $ids): void
 	{
