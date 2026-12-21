@@ -53,7 +53,7 @@ class GroupActionsPresenter extends AbstractPresenter
 	}
 
 	/**
-	 * @param mixed[] $ids
+	 * @param array<int, int|string> $ids
 	 */
 	public function groupChangeStatus(array $ids, string $newStatus): void
 	{
@@ -83,7 +83,7 @@ class GroupActionsPresenter extends AbstractPresenter
 	}
 
 	/**
-	 * @param mixed[] $ids
+	 * @param array<int, int|string> $ids
 	 */
 	public function groupAddNote(array $ids, string $value): void
 	{
@@ -101,7 +101,7 @@ class GroupActionsPresenter extends AbstractPresenter
 	}
 
 	/**
-	 * @param mixed[] $ids
+	 * @param array<int, int|string> $ids
 	 */
 	public function groupSend(array $ids, string $key): void
 	{
@@ -119,7 +119,7 @@ class GroupActionsPresenter extends AbstractPresenter
 	}
 
 	/**
-	 * @param mixed[] $ids
+	 * @param array<int, int|string> $ids
 	 */
 	public function groupDelete(array $ids): void
 	{
@@ -137,7 +137,7 @@ class GroupActionsPresenter extends AbstractPresenter
 	}
 
 	/**
-	 * @param mixed[] $ids
+	 * @param array<int, int|string> $ids
 	 */
 	public function sayHello(array $ids): void
 	{
